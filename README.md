@@ -1,8 +1,8 @@
 # World in One Frame — 3 December 2026
 
-[![make.fun](https://img.shields.io/badge/make.fun-news--image--20261203-blue)](https://make.fun/bounty/news-image-20261203)
-[![38 stories](https://img.shields.io/badge/stories-38-green)](https://make.fun/bounty/news-image-20261203)
-[![10 regions](https://img.shields.io/badge/regions-10-orange)](https://make.fun/bounty/news-image-20261203)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/xfreehome/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/xfreehome/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 An entry for the [make.fun](https://make.fun) competition
 [news-image-20261203](https://make.fun/bounty/news-image-20261203) —
